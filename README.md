@@ -42,7 +42,7 @@ PINNED: pytest_passed=71 pytest_failed=0 cli_modules=18 smoke_cli_ok=18 memory_l
 
 ## Install and check
 
-Dependencies are the Python standard library plus `pytest>=8.0` from `requirements.txt`. No API key and no Kaggle credential is used.
+Dependencies are the Python standard library plus `pytest>=9.2.0` from `requirements.txt`. No API key and no Kaggle credential is used.
 
 CI Python is 3.10 and 3.12 in `checks.yml`, 3.12 in `ci.yml`, and 3.11 in `pr-checks.yml`.
 

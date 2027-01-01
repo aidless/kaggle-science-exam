@@ -30,3 +30,7 @@ test asserts n_stages=0, health="D".
 `make check` must exit 0. That runs `python3 -m pytest tests -q`,
 `tests/smoke_test.py`, and `eval/run_cases.py`, including a selftest that must
 fail exactly one case.
+
+## Version history
+
+The [original specification](https://github.com/aidless/kaggle-science-exam/blob/ff97cee9e7467ffed3f0d35f70ab337d7b537e07/PREREG.md) remains available. The stage summary module was already tracked in July 2026. The specification entered Git in November 2026. Git history alone cannot establish when a private draft was written.

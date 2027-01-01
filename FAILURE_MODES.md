@@ -40,7 +40,7 @@ GitHub About text is outside this repository. Until it is updated, the GitHub bl
 
 ## CI footguns that were fixed
 
-`pr-checks.yml` used to append `|| true` to compileall and to pip install, and it skipped tests when pytest was missing. Those steps now fail closed and run `make check`. `ci.yml` used to say this repository had no `requirements.txt` and cited a `253 passed` figure that is not this suite. `requirements.txt` is `pytest>=8.0`, and the verify job runs `make check`.
+`pr-checks.yml` used to append `|| true` to compileall and to pip install, and it skipped tests when pytest was missing. Those steps now fail closed and run `make check`. `ci.yml` used to say this repository had no `requirements.txt` and cited a `253 passed` figure that is not this suite. `requirements.txt` is `pytest>=9.2.0`, and the verify job runs `make check`.
 
 ## Specification timing
 

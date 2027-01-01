@@ -375,7 +375,7 @@ def main() -> int:
         selftest_ratio,
         f"{got['check_budget_minutes']} minutes",
         "No package version is declared",
-        "pytest>=8.0",
+        "pytest>=9.2.0",
         PYTEST_CMD,
         "D1-D40 未重建",
         SMOKE_BANNER,
@@ -417,8 +417,8 @@ def main() -> int:
         fail("committed memory note no longer supports the README attribution")
 
     requirements = (ROOT / "requirements.txt").read_text(encoding="utf-8").strip()
-    if requirements != "pytest>=8.0":
-        fail(f"requirements.txt is {requirements!r}; README pins pytest>=8.0")
+    if requirements != "pytest>=9.2.0":
+        fail(f"requirements.txt is {requirements!r}; README pins pytest>=9.2.0")
     makefile = (ROOT / "Makefile").read_text(encoding="utf-8")
     if PYTEST_CMD not in makefile:
         fail(f"Makefile is missing {PYTEST_CMD}")
